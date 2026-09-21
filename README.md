@@ -1,16 +1,47 @@
-# AudioX
+# STELLARIO
 
-A polished download landing page for AudioX, an upcoming Gorilla Tag audio panel menu.
+A modern online gaming website built for speed, functionality, and fun.
+
+STELLARIO is a developer-created gaming platform focused on delivering a smooth and polished experience for playing browser games through a clean and animated interface.
+
+## About
+
+STELLARIO was created by **Floppa**, a developer focused on building creative web experiences with modern designs, smooth animations, and fast user experiences.
+
+The goal of STELLARIO is to create a lightweight gaming hub where users can quickly discover and launch games in one place.
+
+## Features
+
+- Fast game loading
+- Modern animated interface
+- Searchable game system
+- Dynamic game selection
+- Custom UI animations
+- Responsive design
+- Clean navigation
 
 ## Structure
-- `index.html` — page structure
-- `css/style.css` — visual system and responsive layout
-- `js/main.js` — typing title, download feedback, scroll reveal, card motion
-- `animations/effects.js` — interactive starfield/parallax effects
-- `data/site-data.json` — editable release metadata
-- `downloads/README.md` — placeholder for the real release package
 
-## Release file
-The current download button intentionally creates a preview placeholder because no real AudioX build has been added yet. Replace the placeholder behavior in `js/main.js` with the final release asset when it is ready.
+- `index.html` — main website structure
+- `css/` — styling and visual system
+- `js/` — website functionality and interactions
+- `data/` — editable website data
+- `assets/` — images, icons, and resources
 
-This project is a community-made Gorilla Tag companion project and is not affiliated with or endorsed by Another Axiom.
+## Developer
+
+Created and maintained by:
+
+**Floppa**
+
+Building creative websites and interactive projects.
+
+## License
+
+This project uses a custom license.
+
+The source code may be viewed for learning purposes, but reuse, redistribution, or publishing modified versions requires credit to the original creator.
+
+See `LICENSE` for full terms.
+
+Copyright © Floppa
